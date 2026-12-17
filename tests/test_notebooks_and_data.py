@@ -1,4 +1,4 @@
-"""Repository-wide integrity tests for datasets, PDF guides, and executed notebooks."""
+"""Repository-wide integrity tests for datasets, PDF guides, and executed library notebooks."""
 
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ def test_all_notebooks_executed_and_error_free() -> None:
         for nb in sorted(ROOT.rglob("*.ipynb"))
         if ".venv" not in nb.parts and ".ipynb_checkpoints" not in nb.parts
     ]
-    assert len(notebooks) == 16
+    assert len(notebooks) == 12
     for nb_path in notebooks:
         nb = nbformat.read(nb_path, as_version=4)
         for idx, cell in enumerate(nb.cells):
@@ -40,7 +40,6 @@ def test_all_notebooks_executed_and_error_free() -> None:
 def test_core_datasets_and_fixtures_load_cleanly() -> None:
     assert len(pd.read_csv(ROOT / "data" / "superstore_sales.csv")) == 9994
     assert len(pd.read_csv(ROOT / "data" / "telco_customer_churn.csv")) == 7043
-    assert len(pd.read_csv(ROOT / "data" / "titanic_train.csv")) == 891
     assert len(pd.read_csv(ROOT / "data" / "student_performance.csv")) == 100
     assert len(pd.read_csv(ROOT / "data" / "penguins.csv")) == 344
     assert len(pd.read_csv(ROOT / "data" / "smartphones.csv")) == 1020

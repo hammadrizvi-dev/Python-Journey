@@ -1,79 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 205" width="980" height="205" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 205" width="920" height="205" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#78716C"/>
     </marker>
   </defs>
 
-  <rect width="980" height="205" rx="10" fill="#FAF8F5" stroke="#D6D3D1" stroke-width="1.5"/>
-  <text x="26" y="34" font-size="13" font-weight="700" fill="#1C1917" letter-spacing="0.4">PYTHON ENGINEERING &amp; ANALYTICS CURRICULUM</text>
-  <text x="954" y="34" font-size="11.5" fill="#78716C" text-anchor="end">7 Visual PDF Guides · 16 Executed Notebooks · Streamlit App</text>
+  <rect width="920" height="205" rx="10" fill="#FAF8F5" stroke="#D6D3D1" stroke-width="1.5"/>
+  <text x="26" y="34" font-size="13" font-weight="700" fill="#1C1917" letter-spacing="0.4">PYTHON CORE, LIBRARIES &amp; INTERACTIVE APPS TRACK</text>
+  <text x="894" y="34" font-size="11.5" fill="#78716C" text-anchor="end">7 Visual PDF Guides · 12 Executed Notebooks · 7 Stdlib Utilities</text>
 
   <!-- 01 Core -->
-  <rect x="26" y="56" width="142" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
-  <rect x="26" y="56" width="142" height="28" rx="8" fill="#1C1917"/>
-  <rect x="26" y="72" width="142" height="12" fill="#1C1917"/>
-  <text x="97" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">01 · Python Core</text>
-  <text x="97" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Stdlib &amp; Internals</text>
-  <text x="97" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">Containers, yield, JSON</text>
-  <text x="97" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">7 Toolkit Utilities</text>
-  <text x="97" y="160" font-size="9.5" font-weight="600" fill="#115E59" text-anchor="middle">2 Notebooks + Tests</text>
+  <rect x="26" y="56" width="156" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
+  <rect x="26" y="56" width="156" height="28" rx="8" fill="#1C1917"/>
+  <rect x="26" y="72" width="156" height="12" fill="#1C1917"/>
+  <text x="104" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">01 · Python Core</text>
+  <text x="104" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Stdlib &amp; Internals</text>
+  <text x="104" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">Sets, yield, JSON, Traps</text>
+  <text x="104" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">7 Toolkit Utilities</text>
+  <text x="104" y="160" font-size="9.5" font-weight="600" fill="#115E59" text-anchor="middle">2 Notebooks + 7 Tests</text>
 
-  <path d="M 168 117 L 184 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 182 117 L 200 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
 
   <!-- 02 NumPy -->
-  <rect x="188" y="56" width="142" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
-  <rect x="188" y="56" width="142" height="28" rx="8" fill="#115E59"/>
-  <rect x="188" y="72" width="142" height="12" fill="#115E59"/>
-  <text x="259" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">02 · NumPy</text>
-  <text x="259" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Vectorized Math</text>
-  <text x="259" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">Strides, Views, Axis</text>
-  <text x="259" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">Broadcasting, OLS</text>
-  <text x="259" y="160" font-size="9.5" font-weight="600" fill="#115E59" text-anchor="middle">3 Notebooks + 10 Drills</text>
+  <rect x="204" y="56" width="156" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
+  <rect x="204" y="56" width="156" height="28" rx="8" fill="#115E59"/>
+  <rect x="204" y="72" width="156" height="12" fill="#115E59"/>
+  <text x="282" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">02 · NumPy</text>
+  <text x="282" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Vectorized Math</text>
+  <text x="282" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">Strides, Views, Axis</text>
+  <text x="282" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">Broadcasting, OLS</text>
+  <text x="282" y="160" font-size="9.5" font-weight="600" fill="#115E59" text-anchor="middle">3 Notebooks + 10 Drills</text>
 
-  <path d="M 330 117 L 346 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 360 117 L 378 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
 
   <!-- 03 Pandas -->
-  <rect x="350" y="56" width="142" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
-  <rect x="350" y="56" width="142" height="28" rx="8" fill="#0F766E"/>
-  <rect x="350" y="72" width="142" height="12" fill="#0F766E"/>
-  <text x="421" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">03 · Pandas</text>
-  <text x="421" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Tabular Pipelines</text>
-  <text x="421" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">loc/iloc, Parquet, .str</text>
-  <text x="421" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">agg vs transform, TS</text>
-  <text x="421" y="160" font-size="9.5" font-weight="600" fill="#115E59" text-anchor="middle">3 Notebooks + 10 Drills</text>
+  <rect x="382" y="56" width="156" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
+  <rect x="382" y="56" width="156" height="28" rx="8" fill="#0F766E"/>
+  <rect x="382" y="72" width="156" height="12" fill="#0F766E"/>
+  <text x="460" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">03 · Pandas</text>
+  <text x="460" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Tabular Pipelines</text>
+  <text x="460" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">loc/iloc, Parquet, .str</text>
+  <text x="460" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">agg vs transform, TS</text>
+  <text x="460" y="160" font-size="9.5" font-weight="600" fill="#115E59" text-anchor="middle">3 Notebooks + 10 Drills</text>
 
-  <path d="M 492 117 L 508 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 538 117 L 556 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
 
   <!-- 04 Visualization -->
-  <rect x="512" y="56" width="142" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
-  <rect x="512" y="56" width="142" height="28" rx="8" fill="#C2410C"/>
-  <rect x="512" y="72" width="142" height="12" fill="#C2410C"/>
-  <text x="583" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">04 · Data Viz</text>
-  <text x="583" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Mpl · Sns · Plotly</text>
-  <text x="583" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">OO mosaic, FacetGrid</text>
-  <text x="583" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">Interactive HTML</text>
-  <text x="583" y="160" font-size="9.5" font-weight="600" fill="#C2410C" text-anchor="middle">3 Notebooks + Exports</text>
+  <rect x="560" y="56" width="156" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
+  <rect x="560" y="56" width="156" height="28" rx="8" fill="#C2410C"/>
+  <rect x="560" y="72" width="156" height="12" fill="#C2410C"/>
+  <text x="638" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">04 · Data Viz</text>
+  <text x="638" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Mpl · Sns · Plotly</text>
+  <text x="638" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">OO mosaic, FacetGrid</text>
+  <text x="638" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">Interactive HTML</text>
+  <text x="638" y="160" font-size="9.5" font-weight="600" fill="#C2410C" text-anchor="middle">3 Notebooks + Exports</text>
 
-  <path d="M 654 117 L 670 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 716 117 L 734 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
 
   <!-- 05 Streamlit -->
-  <rect x="674" y="56" width="136" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
-  <rect x="674" y="56" width="136" height="28" rx="8" fill="#9F1239"/>
-  <rect x="674" y="72" width="136" height="12" fill="#9F1239"/>
-  <text x="742" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">05 · Streamlit</text>
-  <text x="742" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Live Data App</text>
-  <text x="742" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">cache_data, st.form</text>
-  <text x="742" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">session_state UI</text>
-  <text x="742" y="160" font-size="9.5" font-weight="600" fill="#9F1239" text-anchor="middle">AppTest Verified</text>
-
-  <path d="M 810 117 L 826 117" stroke="#78716C" stroke-width="1.8" marker-end="url(#arr)"/>
-
-  <!-- 06 Projects -->
-  <rect x="830" y="56" width="124" height="122" rx="8" fill="#F2EFE9" stroke="#1C1917" stroke-width="1.6"/>
-  <text x="892" y="84" font-size="11.5" font-weight="700" fill="#1C1917" text-anchor="middle">06 · Capstones</text>
-  <text x="892" y="106" font-size="10" font-weight="600" fill="#292524" text-anchor="middle">Superstore RFM</text>
-  <text x="892" y="122" font-size="10" font-weight="600" fill="#292524" text-anchor="middle">Telco Churn ML</text>
-  <text x="892" y="138" font-size="10" font-weight="600" fill="#292524" text-anchor="middle">Titanic &amp; Student</text>
-  <text x="892" y="162" font-size="9.5" font-weight="700" fill="#115E59" text-anchor="middle">CI Verified</text>
+  <rect x="738" y="56" width="156" height="122" rx="8" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="1.4"/>
+  <rect x="738" y="56" width="156" height="28" rx="8" fill="#9F1239"/>
+  <rect x="738" y="72" width="156" height="12" fill="#9F1239"/>
+  <text x="816" y="74" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">05 · Streamlit</text>
+  <text x="816" y="103" font-size="11" font-weight="600" fill="#1C1917" text-anchor="middle">Live Data App</text>
+  <text x="816" y="122" font-size="9.8" fill="#57534E" text-anchor="middle">cache_data, st.form</text>
+  <text x="816" y="138" font-size="9.8" fill="#57534E" text-anchor="middle">session_state UI</text>
+  <text x="816" y="160" font-size="9.5" font-weight="600" fill="#9F1239" text-anchor="middle">AppTest CI Verified</text>
 </svg>

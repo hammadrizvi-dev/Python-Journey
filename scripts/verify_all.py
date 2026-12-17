@@ -1,4 +1,4 @@
-"""Verify all notebooks, datasets, toolkit modules, and Streamlit app checks in one command."""
+"""Verify all 7 PDF guides, 12 notebooks, 21 data fixtures, toolkit, and Streamlit AppTest in one command."""
 
 from __future__ import annotations
 
@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def verify_notebooks() -> int:
     notebooks = sorted(ROOT.rglob("*.ipynb"))
     notebooks = [nb for nb in notebooks if ".venv" not in nb.parts and ".ipynb_checkpoints" not in nb.parts]
-    assert len(notebooks) == 16, f"Expected 16 executed notebooks, found {len(notebooks)}"
+    assert len(notebooks) == 12, f"Expected 12 executed notebooks, found {len(notebooks)}"
 
     for nb_path in notebooks:
         nb = nbformat.read(nb_path, as_version=4)
@@ -33,7 +33,7 @@ def verify_notebooks() -> int:
                     assert out.get("output_type") != "error", (
                         f"{nb_path.name} cell[{idx}] raised {out.get('ename')}: {out.get('evalue')}"
                     )
-    print(f"[PASS] Notebooks ({len(notebooks)}/16 executed, zero errors, zero hardcoded paths)")
+    print(f"[PASS] Notebooks ({len(notebooks)}/12 executed, zero errors, zero hardcoded paths)")
     return len(notebooks)
 
 
@@ -53,18 +53,18 @@ def verify_datasets_and_docs() -> None:
 
     superstore = pd.read_csv(ROOT / "data" / "superstore_sales.csv")
     telco = pd.read_csv(ROOT / "data" / "telco_customer_churn.csv")
-    titanic = pd.read_csv(ROOT / "data" / "titanic_train.csv")
     students = pd.read_csv(ROOT / "data" / "student_performance.csv")
     penguins = pd.read_csv(ROOT / "data" / "penguins.csv")
+    smartphones = pd.read_csv(ROOT / "data" / "smartphones.csv")
     orders_json = json.loads((ROOT / "data" / "api_orders_sample.json").read_text(encoding="utf-8"))
 
     assert len(superstore) == 9994
     assert len(telco) == 7043
-    assert len(titanic) == 891
     assert len(students) == 100
     assert len(penguins) == 344
+    assert len(smartphones) == 1020
     assert len(orders_json) == 250
-    print("[PASS] Docs & Datasets (7 PDF guides + 6 core datasets + 17 supporting fixtures verified)")
+    print("[PASS] Docs & Datasets (7 PDF guides + 21 data fixtures verified)")
 
 
 def run_pytest_suite() -> None:

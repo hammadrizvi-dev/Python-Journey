@@ -1,6 +1,7 @@
-# Python, NumPy, Pandas & Visualization Practice Bank (40 Prompts)
+# Python, NumPy, Pandas & Visualization Practice Bank (36 Prompts)
 
-A self-check interview & engineering problem bank mapped to modules `01–06` and the datasets under [`data/`](data/). Solve each prompt cleanly without copying solutions blindly, then verify your logic against the executed notebooks.
+A self-check interview & engineering problem bank mapped to modules `01–05` and the datasets under [`data/`](data/). Solve each prompt cleanly before inspecting the solutions inside the executed notebooks.  
+*(Looking for full business EDA & ML case studies? See sister repository [`Data-Science-Journey`](https://github.com/hammadrizvi-dev/Data-Science-Journey).)*
 
 ---
 
@@ -51,10 +52,3 @@ A self-check interview & engineering problem bank mapped to modules `01–06` an
 34. Export an animated Plotly Gapminder scatter chart (`animation_frame="year"`) to standalone HTML.
 35. Structure a Streamlit dashboard using `st.set_page_config(layout="wide")`, `@st.cache_data`, `st.sidebar`, `st.columns`, `st.tabs`, and `st.download_button`.
 36. Batch multiple Streamlit sliders inside `st.form()` and track historical runs in `st.session_state` tested via `AppTest`.
-
-## Part E · Case Study & Interview Synthesis (`06-projects`)
-
-37. In US Superstore (`9,994` lines), prove mathematically at which discount threshold realized profit margins turn negative.
-38. Build a `Recency–Frequency–Monetary` (RFM) customer segmentation table and yearly cohort retention matrix on Superstore orders.
-39. On IBM Telco Churn (`7,043` customers), train a cross-validated `LogisticRegression` pipeline (`StandardScaler` + `OneHotEncoder`) and extract the top retention vs. churn log-odds drivers.
-40. On Titanic (`891` rows), explain why dividing `Fare` by per-ticket passenger count (`IndividualFare`) fixes fare distortion for traveling families.
