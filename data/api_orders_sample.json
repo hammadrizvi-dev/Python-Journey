@@ -1,0 +1,7394 @@
+[
+  {
+    "order_id": "ORD-2026-0001",
+    "created_at": "2026-12-02T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1001",
+      "name": "Customer 1",
+      "email": "  user1@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0002",
+    "created_at": "2026-12-03T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1002",
+      "name": "Customer 2",
+      "email": "  user2@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0003",
+    "created_at": "2026-12-04T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1003",
+      "name": "Customer 3",
+      "email": "  user3@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0004",
+    "created_at": "2026-12-05T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1004",
+      "name": "Customer 4",
+      "email": "  user4@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0005",
+    "created_at": "2026-12-06T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1005",
+      "name": "Customer 5",
+      "email": "  user5@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0006",
+    "created_at": "2026-12-07T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1006",
+      "name": "Customer 6",
+      "email": "  user6@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0007",
+    "created_at": "2026-12-08T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1007",
+      "name": "Customer 7",
+      "email": "  user7@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0008",
+    "created_at": "2026-12-09T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1008",
+      "name": "Customer 8",
+      "email": "  user8@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0009",
+    "created_at": "2026-12-10T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1009",
+      "name": "Customer 9",
+      "email": "  user9@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0010",
+    "created_at": "2026-12-11T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1010",
+      "name": "Customer 10",
+      "email": "  user10@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0011",
+    "created_at": "2026-12-12T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1011",
+      "name": "Customer 11",
+      "email": "  user11@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0012",
+    "created_at": "2026-12-13T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1012",
+      "name": "Customer 12",
+      "email": "  user12@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0013",
+    "created_at": "2026-12-14T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1013",
+      "name": "Customer 13",
+      "email": "  user13@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0014",
+    "created_at": "2026-12-15T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1014",
+      "name": "Customer 14",
+      "email": "  user14@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0015",
+    "created_at": "2026-12-16T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1015",
+      "name": "Customer 15",
+      "email": "  user15@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0016",
+    "created_at": "2026-12-17T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1016",
+      "name": "Customer 16",
+      "email": "  user16@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0017",
+    "created_at": "2026-12-18T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1017",
+      "name": "Customer 17",
+      "email": "  user17@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0018",
+    "created_at": "2026-12-19T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1018",
+      "name": "Customer 18",
+      "email": "  user18@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0019",
+    "created_at": "2026-12-20T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1019",
+      "name": "Customer 19",
+      "email": "bad-email",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0020",
+    "created_at": "2026-12-21T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1020",
+      "name": "Customer 20",
+      "email": "  user20@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0021",
+    "created_at": "2026-12-22T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1021",
+      "name": "Customer 21",
+      "email": "  user21@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0022",
+    "created_at": "2026-12-23T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1022",
+      "name": "Customer 22",
+      "email": "  user22@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0023",
+    "created_at": "2026-12-24T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1023",
+      "name": "Customer 23",
+      "email": "  user23@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0024",
+    "created_at": "2026-12-25T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1024",
+      "name": "Customer 24",
+      "email": "  user24@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0025",
+    "created_at": "2026-12-26T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1025",
+      "name": "Customer 25",
+      "email": "  user25@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0026",
+    "created_at": "2026-12-27T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1026",
+      "name": "Customer 26",
+      "email": "  user26@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0027",
+    "created_at": "2026-12-28T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1027",
+      "name": "Customer 27",
+      "email": "  user27@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0028",
+    "created_at": "2026-12-01T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1028",
+      "name": "Customer 28",
+      "email": "  user28@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0029",
+    "created_at": "2026-12-02T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1029",
+      "name": "Customer 29",
+      "email": "  user29@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0030",
+    "created_at": "2026-12-03T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1030",
+      "name": "Customer 30",
+      "email": "  user30@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0031",
+    "created_at": "2026-12-04T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1031",
+      "name": "Customer 31",
+      "email": "  user31@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0032",
+    "created_at": "2026-12-05T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1032",
+      "name": "Customer 32",
+      "email": "  user32@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0033",
+    "created_at": "2026-12-06T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1033",
+      "name": "Customer 33",
+      "email": "  user33@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0034",
+    "created_at": "2026-12-07T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1034",
+      "name": "Customer 34",
+      "email": "  user34@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0035",
+    "created_at": "2026-12-08T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1035",
+      "name": "Customer 35",
+      "email": "  user35@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0036",
+    "created_at": "2026-12-09T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1036",
+      "name": "Customer 36",
+      "email": "  user36@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0037",
+    "created_at": "2026-12-10T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1037",
+      "name": "Customer 37",
+      "email": "  user37@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0038",
+    "created_at": "2026-12-11T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1038",
+      "name": "Customer 38",
+      "email": "bad-email",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0039",
+    "created_at": "2026-12-12T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1039",
+      "name": "Customer 39",
+      "email": "  user39@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0040",
+    "created_at": "2026-12-13T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1040",
+      "name": "Customer 40",
+      "email": "  user40@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0041",
+    "created_at": "2026-12-14T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1041",
+      "name": "Customer 41",
+      "email": "  user41@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0042",
+    "created_at": "2026-12-15T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1042",
+      "name": "Customer 42",
+      "email": "  user42@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0043",
+    "created_at": "2026-12-16T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1043",
+      "name": "Customer 43",
+      "email": "  user43@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0044",
+    "created_at": "2026-12-17T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1044",
+      "name": "Customer 44",
+      "email": "  user44@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0045",
+    "created_at": "2026-12-18T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1045",
+      "name": "Customer 45",
+      "email": "  user45@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0046",
+    "created_at": "2026-12-19T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1046",
+      "name": "Customer 46",
+      "email": "  user46@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0047",
+    "created_at": "2026-12-20T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1047",
+      "name": "Customer 47",
+      "email": "  user47@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0048",
+    "created_at": "2026-12-21T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1048",
+      "name": "Customer 48",
+      "email": "  user48@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0049",
+    "created_at": "2026-12-22T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1049",
+      "name": "Customer 49",
+      "email": "  user49@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0050",
+    "created_at": "2026-12-23T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1050",
+      "name": "Customer 50",
+      "email": "  user50@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0051",
+    "created_at": "2026-12-24T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1051",
+      "name": "Customer 51",
+      "email": "  user51@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0052",
+    "created_at": "2026-12-25T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1052",
+      "name": "Customer 52",
+      "email": "  user52@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0053",
+    "created_at": "2026-12-26T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1053",
+      "name": "Customer 53",
+      "email": "  user53@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0054",
+    "created_at": "2026-12-27T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1054",
+      "name": "Customer 54",
+      "email": "  user54@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0055",
+    "created_at": "2026-12-28T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1055",
+      "name": "Customer 55",
+      "email": "  user55@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0056",
+    "created_at": "2026-12-01T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1056",
+      "name": "Customer 56",
+      "email": "  user56@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0057",
+    "created_at": "2026-12-02T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1057",
+      "name": "Customer 57",
+      "email": "bad-email",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0058",
+    "created_at": "2026-12-03T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1058",
+      "name": "Customer 58",
+      "email": "  user58@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0059",
+    "created_at": "2026-12-04T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1059",
+      "name": "Customer 59",
+      "email": "  user59@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0060",
+    "created_at": "2026-12-05T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1060",
+      "name": "Customer 60",
+      "email": "  user60@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0061",
+    "created_at": "2026-12-06T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1061",
+      "name": "Customer 61",
+      "email": "  user61@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0062",
+    "created_at": "2026-12-07T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1062",
+      "name": "Customer 62",
+      "email": "  user62@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0063",
+    "created_at": "2026-12-08T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1063",
+      "name": "Customer 63",
+      "email": "  user63@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0064",
+    "created_at": "2026-12-09T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1064",
+      "name": "Customer 64",
+      "email": "  user64@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0065",
+    "created_at": "2026-12-10T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1065",
+      "name": "Customer 65",
+      "email": "  user65@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0066",
+    "created_at": "2026-12-11T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1066",
+      "name": "Customer 66",
+      "email": "  user66@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0067",
+    "created_at": "2026-12-12T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1067",
+      "name": "Customer 67",
+      "email": "  user67@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0068",
+    "created_at": "2026-12-13T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1068",
+      "name": "Customer 68",
+      "email": "  user68@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0069",
+    "created_at": "2026-12-14T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1069",
+      "name": "Customer 69",
+      "email": "  user69@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0070",
+    "created_at": "2026-12-15T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1070",
+      "name": "Customer 70",
+      "email": "  user70@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0071",
+    "created_at": "2026-12-16T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1071",
+      "name": "Customer 71",
+      "email": "  user71@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0072",
+    "created_at": "2026-12-17T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1072",
+      "name": "Customer 72",
+      "email": "  user72@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0073",
+    "created_at": "2026-12-18T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1073",
+      "name": "Customer 73",
+      "email": "  user73@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0074",
+    "created_at": "2026-12-19T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1074",
+      "name": "Customer 74",
+      "email": "  user74@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0075",
+    "created_at": "2026-12-20T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1000",
+      "name": "Customer 0",
+      "email": "  user0@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0076",
+    "created_at": "2026-12-21T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1001",
+      "name": "Customer 1",
+      "email": "bad-email",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0077",
+    "created_at": "2026-12-22T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1002",
+      "name": "Customer 2",
+      "email": "  user2@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0078",
+    "created_at": "2026-12-23T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1003",
+      "name": "Customer 3",
+      "email": "  user3@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0079",
+    "created_at": "2026-12-24T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1004",
+      "name": "Customer 4",
+      "email": "  user4@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0080",
+    "created_at": "2026-12-25T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1005",
+      "name": "Customer 5",
+      "email": "  user5@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0081",
+    "created_at": "2026-12-26T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1006",
+      "name": "Customer 6",
+      "email": "  user6@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0082",
+    "created_at": "2026-12-27T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1007",
+      "name": "Customer 7",
+      "email": "  user7@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0083",
+    "created_at": "2026-12-28T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1008",
+      "name": "Customer 8",
+      "email": "  user8@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0084",
+    "created_at": "2026-12-01T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1009",
+      "name": "Customer 9",
+      "email": "  user9@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0085",
+    "created_at": "2026-12-02T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1010",
+      "name": "Customer 10",
+      "email": "  user10@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0086",
+    "created_at": "2026-12-03T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1011",
+      "name": "Customer 11",
+      "email": "  user11@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0087",
+    "created_at": "2026-12-04T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1012",
+      "name": "Customer 12",
+      "email": "  user12@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0088",
+    "created_at": "2026-12-05T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1013",
+      "name": "Customer 13",
+      "email": "  user13@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0089",
+    "created_at": "2026-12-06T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1014",
+      "name": "Customer 14",
+      "email": "  user14@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0090",
+    "created_at": "2026-12-07T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1015",
+      "name": "Customer 15",
+      "email": "  user15@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0091",
+    "created_at": "2026-12-08T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1016",
+      "name": "Customer 16",
+      "email": "  user16@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0092",
+    "created_at": "2026-12-09T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1017",
+      "name": "Customer 17",
+      "email": "  user17@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0093",
+    "created_at": "2026-12-10T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1018",
+      "name": "Customer 18",
+      "email": "  user18@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0094",
+    "created_at": "2026-12-11T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1019",
+      "name": "Customer 19",
+      "email": "  user19@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0095",
+    "created_at": "2026-12-12T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1020",
+      "name": "Customer 20",
+      "email": "bad-email",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0096",
+    "created_at": "2026-12-13T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1021",
+      "name": "Customer 21",
+      "email": "  user21@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0097",
+    "created_at": "2026-12-14T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1022",
+      "name": "Customer 22",
+      "email": "  user22@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0098",
+    "created_at": "2026-12-15T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1023",
+      "name": "Customer 23",
+      "email": "  user23@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0099",
+    "created_at": "2026-12-16T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1024",
+      "name": "Customer 24",
+      "email": "  user24@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0100",
+    "created_at": "2026-12-17T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1025",
+      "name": "Customer 25",
+      "email": "  user25@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0101",
+    "created_at": "2026-12-18T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1026",
+      "name": "Customer 26",
+      "email": "  user26@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0102",
+    "created_at": "2026-12-19T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1027",
+      "name": "Customer 27",
+      "email": "  user27@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0103",
+    "created_at": "2026-12-20T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1028",
+      "name": "Customer 28",
+      "email": "  user28@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0104",
+    "created_at": "2026-12-21T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1029",
+      "name": "Customer 29",
+      "email": "  user29@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0105",
+    "created_at": "2026-12-22T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1030",
+      "name": "Customer 30",
+      "email": "  user30@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0106",
+    "created_at": "2026-12-23T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1031",
+      "name": "Customer 31",
+      "email": "  user31@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0107",
+    "created_at": "2026-12-24T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1032",
+      "name": "Customer 32",
+      "email": "  user32@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0108",
+    "created_at": "2026-12-25T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1033",
+      "name": "Customer 33",
+      "email": "  user33@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0109",
+    "created_at": "2026-12-26T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1034",
+      "name": "Customer 34",
+      "email": "  user34@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0110",
+    "created_at": "2026-12-27T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1035",
+      "name": "Customer 35",
+      "email": "  user35@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0111",
+    "created_at": "2026-12-28T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1036",
+      "name": "Customer 36",
+      "email": "  user36@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0112",
+    "created_at": "2026-12-01T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1037",
+      "name": "Customer 37",
+      "email": "  user37@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0113",
+    "created_at": "2026-12-02T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1038",
+      "name": "Customer 38",
+      "email": "  user38@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0114",
+    "created_at": "2026-12-03T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1039",
+      "name": "Customer 39",
+      "email": "bad-email",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0115",
+    "created_at": "2026-12-04T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1040",
+      "name": "Customer 40",
+      "email": "  user40@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0116",
+    "created_at": "2026-12-05T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1041",
+      "name": "Customer 41",
+      "email": "  user41@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0117",
+    "created_at": "2026-12-06T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1042",
+      "name": "Customer 42",
+      "email": "  user42@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0118",
+    "created_at": "2026-12-07T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1043",
+      "name": "Customer 43",
+      "email": "  user43@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0119",
+    "created_at": "2026-12-08T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1044",
+      "name": "Customer 44",
+      "email": "  user44@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0120",
+    "created_at": "2026-12-09T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1045",
+      "name": "Customer 45",
+      "email": "  user45@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0121",
+    "created_at": "2026-12-10T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1046",
+      "name": "Customer 46",
+      "email": "  user46@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0122",
+    "created_at": "2026-12-11T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1047",
+      "name": "Customer 47",
+      "email": "  user47@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0123",
+    "created_at": "2026-12-12T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1048",
+      "name": "Customer 48",
+      "email": "  user48@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0124",
+    "created_at": "2026-12-13T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1049",
+      "name": "Customer 49",
+      "email": "  user49@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0125",
+    "created_at": "2026-12-14T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1050",
+      "name": "Customer 50",
+      "email": "  user50@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0126",
+    "created_at": "2026-12-15T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1051",
+      "name": "Customer 51",
+      "email": "  user51@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0127",
+    "created_at": "2026-12-16T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1052",
+      "name": "Customer 52",
+      "email": "  user52@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0128",
+    "created_at": "2026-12-17T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1053",
+      "name": "Customer 53",
+      "email": "  user53@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0129",
+    "created_at": "2026-12-18T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1054",
+      "name": "Customer 54",
+      "email": "  user54@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0130",
+    "created_at": "2026-12-19T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1055",
+      "name": "Customer 55",
+      "email": "  user55@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0131",
+    "created_at": "2026-12-20T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1056",
+      "name": "Customer 56",
+      "email": "  user56@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0132",
+    "created_at": "2026-12-21T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1057",
+      "name": "Customer 57",
+      "email": "  user57@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0133",
+    "created_at": "2026-12-22T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1058",
+      "name": "Customer 58",
+      "email": "bad-email",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0134",
+    "created_at": "2026-12-23T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1059",
+      "name": "Customer 59",
+      "email": "  user59@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0135",
+    "created_at": "2026-12-24T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1060",
+      "name": "Customer 60",
+      "email": "  user60@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0136",
+    "created_at": "2026-12-25T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1061",
+      "name": "Customer 61",
+      "email": "  user61@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0137",
+    "created_at": "2026-12-26T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1062",
+      "name": "Customer 62",
+      "email": "  user62@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0138",
+    "created_at": "2026-12-27T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1063",
+      "name": "Customer 63",
+      "email": "  user63@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0139",
+    "created_at": "2026-12-28T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1064",
+      "name": "Customer 64",
+      "email": "  user64@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0140",
+    "created_at": "2026-12-01T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1065",
+      "name": "Customer 65",
+      "email": "  user65@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0141",
+    "created_at": "2026-12-02T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1066",
+      "name": "Customer 66",
+      "email": "  user66@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0142",
+    "created_at": "2026-12-03T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1067",
+      "name": "Customer 67",
+      "email": "  user67@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0143",
+    "created_at": "2026-12-04T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1068",
+      "name": "Customer 68",
+      "email": "  user68@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0144",
+    "created_at": "2026-12-05T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1069",
+      "name": "Customer 69",
+      "email": "  user69@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0145",
+    "created_at": "2026-12-06T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1070",
+      "name": "Customer 70",
+      "email": "  user70@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0146",
+    "created_at": "2026-12-07T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1071",
+      "name": "Customer 71",
+      "email": "  user71@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0147",
+    "created_at": "2026-12-08T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1072",
+      "name": "Customer 72",
+      "email": "  user72@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0148",
+    "created_at": "2026-12-09T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1073",
+      "name": "Customer 73",
+      "email": "  user73@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0149",
+    "created_at": "2026-12-10T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1074",
+      "name": "Customer 74",
+      "email": "  user74@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0150",
+    "created_at": "2026-12-11T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1000",
+      "name": "Customer 0",
+      "email": "  user0@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0151",
+    "created_at": "2026-12-12T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1001",
+      "name": "Customer 1",
+      "email": "  user1@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0152",
+    "created_at": "2026-12-13T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1002",
+      "name": "Customer 2",
+      "email": "bad-email",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0153",
+    "created_at": "2026-12-14T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1003",
+      "name": "Customer 3",
+      "email": "  user3@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0154",
+    "created_at": "2026-12-15T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1004",
+      "name": "Customer 4",
+      "email": "  user4@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0155",
+    "created_at": "2026-12-16T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1005",
+      "name": "Customer 5",
+      "email": "  user5@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0156",
+    "created_at": "2026-12-17T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1006",
+      "name": "Customer 6",
+      "email": "  user6@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0157",
+    "created_at": "2026-12-18T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1007",
+      "name": "Customer 7",
+      "email": "  user7@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0158",
+    "created_at": "2026-12-19T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1008",
+      "name": "Customer 8",
+      "email": "  user8@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0159",
+    "created_at": "2026-12-20T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1009",
+      "name": "Customer 9",
+      "email": "  user9@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0160",
+    "created_at": "2026-12-21T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1010",
+      "name": "Customer 10",
+      "email": "  user10@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0161",
+    "created_at": "2026-12-22T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1011",
+      "name": "Customer 11",
+      "email": "  user11@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0162",
+    "created_at": "2026-12-23T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1012",
+      "name": "Customer 12",
+      "email": "  user12@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0163",
+    "created_at": "2026-12-24T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1013",
+      "name": "Customer 13",
+      "email": "  user13@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0164",
+    "created_at": "2026-12-25T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1014",
+      "name": "Customer 14",
+      "email": "  user14@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0165",
+    "created_at": "2026-12-26T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1015",
+      "name": "Customer 15",
+      "email": "  user15@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0166",
+    "created_at": "2026-12-27T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1016",
+      "name": "Customer 16",
+      "email": "  user16@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0167",
+    "created_at": "2026-12-28T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1017",
+      "name": "Customer 17",
+      "email": "  user17@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0168",
+    "created_at": "2026-12-01T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1018",
+      "name": "Customer 18",
+      "email": "  user18@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0169",
+    "created_at": "2026-12-02T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1019",
+      "name": "Customer 19",
+      "email": "  user19@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0170",
+    "created_at": "2026-12-03T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1020",
+      "name": "Customer 20",
+      "email": "  user20@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0171",
+    "created_at": "2026-12-04T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1021",
+      "name": "Customer 21",
+      "email": "bad-email",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0172",
+    "created_at": "2026-12-05T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1022",
+      "name": "Customer 22",
+      "email": "  user22@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0173",
+    "created_at": "2026-12-06T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1023",
+      "name": "Customer 23",
+      "email": "  user23@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0174",
+    "created_at": "2026-12-07T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1024",
+      "name": "Customer 24",
+      "email": "  user24@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0175",
+    "created_at": "2026-12-08T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1025",
+      "name": "Customer 25",
+      "email": "  user25@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0176",
+    "created_at": "2026-12-09T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1026",
+      "name": "Customer 26",
+      "email": "  user26@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0177",
+    "created_at": "2026-12-10T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1027",
+      "name": "Customer 27",
+      "email": "  user27@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0178",
+    "created_at": "2026-12-11T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1028",
+      "name": "Customer 28",
+      "email": "  user28@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0179",
+    "created_at": "2026-12-12T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1029",
+      "name": "Customer 29",
+      "email": "  user29@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0180",
+    "created_at": "2026-12-13T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1030",
+      "name": "Customer 30",
+      "email": "  user30@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0181",
+    "created_at": "2026-12-14T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1031",
+      "name": "Customer 31",
+      "email": "  user31@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0182",
+    "created_at": "2026-12-15T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1032",
+      "name": "Customer 32",
+      "email": "  user32@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0183",
+    "created_at": "2026-12-16T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1033",
+      "name": "Customer 33",
+      "email": "  user33@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0184",
+    "created_at": "2026-12-17T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1034",
+      "name": "Customer 34",
+      "email": "  user34@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0185",
+    "created_at": "2026-12-18T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1035",
+      "name": "Customer 35",
+      "email": "  user35@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0186",
+    "created_at": "2026-12-19T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1036",
+      "name": "Customer 36",
+      "email": "  user36@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0187",
+    "created_at": "2026-12-20T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1037",
+      "name": "Customer 37",
+      "email": "  user37@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0188",
+    "created_at": "2026-12-21T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1038",
+      "name": "Customer 38",
+      "email": "  user38@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0189",
+    "created_at": "2026-12-22T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1039",
+      "name": "Customer 39",
+      "email": "  user39@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0190",
+    "created_at": "2026-12-23T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1040",
+      "name": "Customer 40",
+      "email": "bad-email",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0191",
+    "created_at": "2026-12-24T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1041",
+      "name": "Customer 41",
+      "email": "  user41@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0192",
+    "created_at": "2026-12-25T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1042",
+      "name": "Customer 42",
+      "email": "  user42@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0193",
+    "created_at": "2026-12-26T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1043",
+      "name": "Customer 43",
+      "email": "  user43@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0194",
+    "created_at": "2026-12-27T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1044",
+      "name": "Customer 44",
+      "email": "  user44@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0195",
+    "created_at": "2026-12-28T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1045",
+      "name": "Customer 45",
+      "email": "  user45@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "coupon_applied"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0196",
+    "created_at": "2026-12-01T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1046",
+      "name": "Customer 46",
+      "email": "  user46@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0197",
+    "created_at": "2026-12-02T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1047",
+      "name": "Customer 47",
+      "email": "  user47@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0198",
+    "created_at": "2026-12-03T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1048",
+      "name": "Customer 48",
+      "email": "  user48@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0199",
+    "created_at": "2026-12-04T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1049",
+      "name": "Customer 49",
+      "email": "  user49@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0200",
+    "created_at": "2026-12-05T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1050",
+      "name": "Customer 50",
+      "email": "  user50@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0201",
+    "created_at": "2026-12-06T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1051",
+      "name": "Customer 51",
+      "email": "  user51@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0202",
+    "created_at": "2026-12-07T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1052",
+      "name": "Customer 52",
+      "email": "  user52@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0203",
+    "created_at": "2026-12-08T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1053",
+      "name": "Customer 53",
+      "email": "  user53@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0204",
+    "created_at": "2026-12-09T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1054",
+      "name": "Customer 54",
+      "email": "  user54@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0205",
+    "created_at": "2026-12-10T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1055",
+      "name": "Customer 55",
+      "email": "  user55@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0206",
+    "created_at": "2026-12-11T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1056",
+      "name": "Customer 56",
+      "email": "  user56@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0207",
+    "created_at": "2026-12-12T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1057",
+      "name": "Customer 57",
+      "email": "  user57@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0208",
+    "created_at": "2026-12-13T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1058",
+      "name": "Customer 58",
+      "email": "  user58@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0209",
+    "created_at": "2026-12-14T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1059",
+      "name": "Customer 59",
+      "email": "bad-email",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0210",
+    "created_at": "2026-12-15T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1060",
+      "name": "Customer 60",
+      "email": "  user60@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0211",
+    "created_at": "2026-12-16T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1061",
+      "name": "Customer 61",
+      "email": "  user61@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0212",
+    "created_at": "2026-12-17T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1062",
+      "name": "Customer 62",
+      "email": "  user62@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0213",
+    "created_at": "2026-12-18T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1063",
+      "name": "Customer 63",
+      "email": "  user63@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0214",
+    "created_at": "2026-12-19T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1064",
+      "name": "Customer 64",
+      "email": "  user64@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0215",
+    "created_at": "2026-12-20T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1065",
+      "name": "Customer 65",
+      "email": "  user65@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0216",
+    "created_at": "2026-12-21T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1066",
+      "name": "Customer 66",
+      "email": "  user66@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0217",
+    "created_at": "2026-12-22T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1067",
+      "name": "Customer 67",
+      "email": "  user67@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0218",
+    "created_at": "2026-12-23T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1068",
+      "name": "Customer 68",
+      "email": "  user68@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0219",
+    "created_at": "2026-12-24T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1069",
+      "name": "Customer 69",
+      "email": "  user69@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0220",
+    "created_at": "2026-12-25T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1070",
+      "name": "Customer 70",
+      "email": "  user70@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0221",
+    "created_at": "2026-12-26T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1071",
+      "name": "Customer 71",
+      "email": "  user71@Example.COM ",
+      "address": {
+        "city": "Delhi",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0222",
+    "created_at": "2026-12-27T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1072",
+      "name": "Customer 72",
+      "email": "  user72@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0223",
+    "created_at": "2026-12-28T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1073",
+      "name": "Customer 73",
+      "email": "  user73@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0224",
+    "created_at": "2026-12-01T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1074",
+      "name": "Customer 74",
+      "email": "  user74@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0225",
+    "created_at": "2026-12-02T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1000",
+      "name": "Customer 0",
+      "email": "  user0@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0226",
+    "created_at": "2026-12-03T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1001",
+      "name": "Customer 1",
+      "email": "  user1@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0227",
+    "created_at": "2026-12-04T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1002",
+      "name": "Customer 2",
+      "email": "  user2@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0228",
+    "created_at": "2026-12-05T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1003",
+      "name": "Customer 3",
+      "email": "bad-email",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0229",
+    "created_at": "2026-12-06T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1004",
+      "name": "Customer 4",
+      "email": "  user4@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0230",
+    "created_at": "2026-12-07T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1005",
+      "name": "Customer 5",
+      "email": "  user5@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0231",
+    "created_at": "2026-12-08T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1006",
+      "name": "Customer 6",
+      "email": "  user6@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0232",
+    "created_at": "2026-12-09T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1007",
+      "name": "Customer 7",
+      "email": "  user7@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0233",
+    "created_at": "2026-12-10T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1008",
+      "name": "Customer 8",
+      "email": "  user8@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0234",
+    "created_at": "2026-12-11T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1009",
+      "name": "Customer 9",
+      "email": "  user9@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0235",
+    "created_at": "2026-12-12T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1010",
+      "name": "Customer 10",
+      "email": "  user10@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 1,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "express",
+      "mobile_app"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0236",
+    "created_at": "2026-12-13T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1011",
+      "name": "Customer 11",
+      "email": "  user11@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0237",
+    "created_at": "2026-12-14T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1012",
+      "name": "Customer 12",
+      "email": "  user12@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0238",
+    "created_at": "2026-12-15T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1013",
+      "name": "Customer 13",
+      "email": "  user13@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0239",
+    "created_at": "2026-12-16T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1014",
+      "name": "Customer 14",
+      "email": "  user14@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 1,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "KEY-03",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 2499.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0240",
+    "created_at": "2026-12-17T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1015",
+      "name": "Customer 15",
+      "email": "  user15@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "prepaid"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0241",
+    "created_at": "2026-12-18T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1016",
+      "name": "Customer 16",
+      "email": "  user16@Example.COM ",
+      "address": {
+        "city": "Mumbai",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0242",
+    "created_at": "2026-12-19T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1017",
+      "name": "Customer 17",
+      "email": "  user17@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "cod",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0243",
+    "created_at": "2026-12-20T09:15:00+05:30",
+    "customer": {
+      "id": "CUST-1018",
+      "name": "Customer 18",
+      "email": "  user18@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 3,
+        "unit_price": 54999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0244",
+    "created_at": "2026-12-21T12:15:00+05:30",
+    "customer": {
+      "id": "CUST-1019",
+      "name": "Customer 19",
+      "email": "  user19@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app",
+      "coupon_applied"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0245",
+    "created_at": "2026-12-22T15:15:00+05:30",
+    "customer": {
+      "id": "CUST-1020",
+      "name": "Customer 20",
+      "email": "  user20@Example.COM ",
+      "address": {
+        "city": "Hyderabad",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "express"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  },
+  {
+    "order_id": "ORD-2026-0246",
+    "created_at": "2026-12-23T18:15:00+05:30",
+    "customer": {
+      "id": "CUST-1021",
+      "name": "Customer 21",
+      "email": "  user21@Example.COM ",
+      "address": {
+        "city": "Pune",
+        "tier": "Plus"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 3,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      }
+    ],
+    "tags": [
+      "express",
+      "prepaid"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0247",
+    "created_at": "2026-12-24T21:15:00+05:30",
+    "customer": {
+      "id": "CUST-1022",
+      "name": "Customer 22",
+      "email": "bad-email",
+      "address": {
+        "city": "Jaipur",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MON-04",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 18499.0
+      },
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 2,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "coupon_applied",
+      "express"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0248",
+    "created_at": "2026-12-25T00:15:00+05:30",
+    "customer": {
+      "id": "CUST-1023",
+      "name": "Customer 23",
+      "email": "  user23@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "Standard"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 2,
+        "unit_price": 12999.0
+      },
+      {
+        "sku": "DSK-05",
+        "category": "Workspace",
+        "qty": 3,
+        "unit_price": 12999.0
+      }
+    ],
+    "tags": [
+      "mobile_app"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0249",
+    "created_at": "2026-12-26T03:15:00+05:30",
+    "customer": {
+      "id": "CUST-1024",
+      "name": "Customer 24",
+      "email": "  user24@Example.COM ",
+      "address": {
+        "city": "Jaipur",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "MOU-02",
+        "category": "Accessories",
+        "qty": 1,
+        "unit_price": 999.0
+      }
+    ],
+    "tags": [
+      "cod"
+    ]
+  },
+  {
+    "order_id": "ORD-2026-0250",
+    "created_at": "2026-12-27T06:15:00+05:30",
+    "customer": {
+      "id": "CUST-1025",
+      "name": "Customer 25",
+      "email": "  user25@Example.COM ",
+      "address": {
+        "city": "Bengaluru",
+        "tier": "VIP"
+      }
+    },
+    "items": [
+      {
+        "sku": "LAP-01",
+        "category": "Electronics",
+        "qty": 2,
+        "unit_price": 54999.0
+      }
+    ],
+    "tags": [
+      "prepaid",
+      "cod"
+    ],
+    "notes": {
+      "gift_wrap": true
+    }
+  }
+]
